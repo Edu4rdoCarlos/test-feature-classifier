@@ -1,0 +1,21 @@
+{
+  "Category A": [
+    {
+      "id": "A_1",
+      "name": "Topic Name 1",
+      "anchor": "keyword1 keyword2 related term synonym concept phrase anchor text for semantic similarity"
+    },
+    {
+      "id": "A_2",
+      "name": "Topic Name 2",
+      "anchor": "keyword3 keyword4 another set of related terms and phrases for this criterion"
+    }
+  ],
+  "Category B": [
+    {
+      "id": "B_1",
+      "name": "Topic Name 3",
+      "anchor": "keyword5 keyword6 descriptive anchor text representing the core ideas of this topic"
+    }
+  ]
+}
